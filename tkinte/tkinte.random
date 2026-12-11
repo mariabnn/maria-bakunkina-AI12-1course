@@ -1,1 +1,39 @@
+#import tkinter as tk
+#import random
+
+#window = tk.Tk()
+#window.title("Random project")
+#window.geometry("800x600")
+#window.resizable(False, False)
+#window.config(background="black")
+
+#label = tk.Label(window, text="33",font=("Arial, 26"), pady=100)
+#label.pack(pady=100)
+
+#def cklick():
+    #label.config(text="Кнопка нажата!")
+    #print("Кнопка нажата!")
+
+#def reset():
+    #label.config(text="13")
+   #print("Сброс")
+
+#def randomizer():
+    #colors = ["black", "white", "blue", "red", "yellow", "green", "pink"]
+    #color = random.choice(colors)
+    #window.config(background=color)
+    #label.config(text=random.randint(1, 200), background=color)
+    #print(color)
+
+#button1 = tk.Button(window, text="Нажать", command=cklick, pady=10)
+#button1.pack(pady=10)
+
+#button2 = tk.Button(window, text="Сброс", command=reset, pady=10)
+#button2.pack(pady=20)
+
+#button3 = tk.Button(window, text="Рандомайзер", command=randomizer)
+#button3.pack()
+
+#window.mainloop()
+
 
