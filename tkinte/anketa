@@ -1,1 +1,53 @@
+import tkinter as tk
 
+window = tk.Tk()
+window.title('AI Club')
+window.geometry('600x800')
+window.config(background='purple')
+
+title = tk.Label(window, text='AI Clube', font=('Arial', 36), foreground='blue', background='darkblue')
+title.pack(pady=20)
+
+text = tk.Label(window, text='Анкета участника', font=('Arial', 18), foreground='white', background='darkblue')
+text.pack()
+
+label1 = tk.Label(window, text='Ваше имя', foreground='white', background='darkblue')
+label1.pack(pady=20)
+entry1 = tk.Entry(window, width=40, background='grey', foreground='white')
+entry1.pack()
+
+label2 = tk.Label(window, text='Ваш возраст', foreground='white', background='darkblue')
+label2.pack(pady=20)
+entry2 = tk.Entry(window, width=40, background='grey', foreground='white')
+entry2.pack()
+
+label3 = tk.Label(window, text='Интересующая область ИИ', foreground='white', background='darkblue')
+label3.pack(pady=20)
+entry3 = tk.Entry(window, width=40, background='grey', foreground='white')
+entry3.pack()
+
+message = tk.Label(window, text='Заполните анкету', foreground='lightblue', background='darkblue')
+message.pack(pady=30)
+
+def send():
+    name = entry1.get()
+    age = entry2.get()
+    area = entry3.get()
+
+    if name == "" or age == "" or area == "":
+        message.config(text='Заполните все поля!')
+    else:
+        message.config(text='АНКЕТА ПРИНЯТА!')
+
+def clear():
+    entry1.delete(0, tk.END)
+    entry2.delete(0, tk.END)
+    entry3.delete(0, tk.END)
+
+button1 = tk.Button(window, text='ОТПРАВИТЬ АНКЕТУ', background='blue', foreground='white', command=send)
+button1.pack(pady=5)
+
+button2 = tk.Button(window, text='Очистить поля', background='grey', foreground='white', command=clear)
+button2.pack(pady=5)
+
+window.mainloop()
