@@ -38,6 +38,9 @@ def send():
         message.config(text='Заполните все поля!')
     else:
         message.config(text='АНКЕТА ПРИНЯТА!')
+        message.config(text=message['text'] + '\nИмя:' + name)
+        message.config(text=message['text'] + '\nВозраст:' + age)
+        message.config(text=message['text'] + '\nОбласть ИИ:' + area)
 
 def clear():
     entry1.delete(0, tk.END)
